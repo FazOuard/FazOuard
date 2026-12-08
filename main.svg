@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 448" width="880" height="448" shape-rendering="crispEdges">
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1000 560"
+     width="1000"
+     height="560"
+     shape-rendering="crispEdges">
   <title>Chambre pixel art mauve</title>
   <desc>Une chambre pixel art mauve avec des étoiles, un setup PC et un chat endormi.</desc>
   <style>
