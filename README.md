@@ -1,7 +1,4 @@
-# Hi there
-
-My name is Fatima Zahra Ouardirhi, short Faz~
-
+![header](main.svg)
 
 I'm a PhD student working on decentralised machine learning, with a focus on federated learning. Outside of my research, I like exploring machine learning more broadly, so you'll find a mix of that across my repos here.
 
