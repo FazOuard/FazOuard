@@ -344,7 +344,7 @@
     <path class="twinkle" d="M220 468h6v-6h4v6h6v4h-6v6h-4v-6h-6z"/>
     <path class="twinkle t2" d="M780 490h6v-6h4v6h6v4h-6v6h-4v-6h-6z"/>
   </g>
-  <text x="500" y="545" text-anchor="middle" font-size="10" fill="#cfc4ee" opacity=".85">under a sky full of stars</text>
+  <text x="500" y="545" text-anchor="middle" font-size="10" fill="#cfc4ee" opacity=".85">Feel free to explore my work, open an issue, or connect if you'd like to collaborate or just chat ML.</text>
 
   <!-- Vignette -->
   <rect width="1000" height="560" fill="url(#vig)"/>
