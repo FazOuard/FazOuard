@@ -1,6 +1,5 @@
-
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" shape-rendering="crispEdges">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 448" width="880" height="448" shape-rendering="crispEdges">
   <title>Chambre pixel art mauve</title>
   <desc>Une chambre pixel art mauve avec des étoiles, un setup PC et un chat endormi.</desc>
   <style>
@@ -43,7 +42,6 @@
     </linearGradient>
   </defs>
 
-  <!-- Mur et sol -->
   <rect width="1000" height="430" fill="url(#wall)"/>
   <rect y="430" width="1000" height="130" fill="#b98783"/>
   <rect y="430" width="1000" height="9" fill="#d6a4a0"/>
@@ -56,7 +54,7 @@
     <rect x="860" y="439" width="4" height="29"/>
   </g>
 
-  <!-- Étoiles -->
+ 
   <g fill="#fff8dc">
     <rect class="twinkle" x="280" y="42" width="7" height="7"/>
     <rect class="twinkle t2" x="680" y="100" width="6" height="6"/>
@@ -66,7 +64,6 @@
     <path class="twinkle t3" d="M850 180h7v-7h5v7h7v5h-7v7h-5v-7h-7z"/>
   </g>
 
-  <!-- Fenêtre -->
   <g>
     <rect x="38" y="58" width="220" height="230" fill="#8d6687"/>
     <rect x="48" y="68" width="200" height="210" fill="url(#night)"/>
@@ -85,7 +82,7 @@
     <path d="M25 48h38v16H25zM233 48h38v16h-38z" fill="#b7a8d8"/>
   </g>
 
-  <!-- Bannière personnalisable -->
+
   <g class="banner">
     <rect x="330" y="34" width="390" height="76" fill="#65527f"/>
     <rect x="338" y="42" width="374" height="60" fill="#eee9fa"/>
@@ -93,13 +90,12 @@
     <text x="525" y="91" font-size="15" fill="#8b78b8" text-anchor="middle">Fatima Zahra Ouardirhi</text>
   </g>
 
-  <!-- Petites étoiles décoratives -->
+
   <g fill="#f2edff">
     <path d="M301 132h7v-7h5v7h7v5h-7v7h-5v-7h-7z"/>
     <path d="M751 125h7v-7h5v7h7v5h-7v7h-5v-7h-7z"/>
   </g>
 
-  <!-- Étagère et livres -->
   <g>
     <rect x="790" y="225" width="170" height="10" fill="#a86e75"/>
     <rect x="790" y="225" width="170" height="3" fill="#d49a9b"/>
@@ -111,7 +107,7 @@
     <rect x="945" y="198" width="8" height="27" fill="#83739f"/>
   </g>
 
-  <!-- Plante -->
+
   <g class="float">
     <rect x="95" y="365" width="58" height="48" fill="#89769e"/>
     <rect x="101" y="357" width="46" height="10" fill="#b5a6cf"/>
@@ -126,7 +122,6 @@
     </g>
   </g>
 
-  <!-- Bureau -->
   <g>
     <rect x="285" y="365" width="14" height="80" fill="#8f5d61"/>
     <rect x="690" y="365" width="14" height="80" fill="#8f5d61"/>
@@ -134,7 +129,7 @@
     <rect x="265" y="350" width="460" height="5" fill="#e5b1a5"/>
   </g>
 
-  <!-- Écran et PC -->
+ 
   <g>
     <rect x="388" y="188" width="260" height="160" fill="#82748e"/>
     <rect x="397" y="197" width="242" height="142" fill="url(#screen)"/>
